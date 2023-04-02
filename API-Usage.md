@@ -38,3 +38,8 @@ Version can be found on the latest releases [here](https://github.com/NoScapeDev
 `api#getAllTags();`
 
 **3.** Make sure you set SupremeTags either soft-depend or depend:
+
+## Tag API Events
+
+`TagAssignEvent`
+`TagBuyEvent`
